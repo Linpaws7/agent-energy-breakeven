@@ -1,0 +1,96 @@
+{
+  "base": {
+    "invoice": {
+      "seconds": 7.995315087640449,
+      "input_tokens": 355,
+      "output_tokens": 32,
+      "pkg_j": 96.57277690596568,
+      "pkg_net_j": 46.93573850396852,
+      "pp0_j": 70.46518129079064,
+      "pp1_j": 0.8913093820315822,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum(r['amount'] for r in rows if r['paid'] == 1 and r['refund'] == 0)",
+      "accepted": true,
+      "attempts": 1,
+      "validation_cases": 9
+    },
+    "eligibility": {
+      "seconds": 7.3097730785,
+      "input_tokens": 381,
+      "output_tokens": 40,
+      "pkg_j": 91.98433877919669,
+      "pkg_net_j": 46.60332714548654,
+      "pp0_j": 65.52016893119922,
+      "pp1_j": 1.3494276646016305,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum(1 for r in rows if r['age'] >= 18 and r['score'] >= 60 and r['verified'] == 1)",
+      "accepted": true,
+      "attempts": 1,
+      "validation_cases": 10
+    },
+    "validation": {
+      "seconds": 6.576350528301887,
+      "input_tokens": 365,
+      "output_tokens": 49,
+      "pkg_j": 83.7418068832722,
+      "pkg_net_j": 42.91407712651409,
+      "pp0_j": 61.12733327706862,
+      "pp1_j": 0.7560125157172481,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum(1 for r in rows if (r['quantity'] < 0 or r['quantity'] > r['capacity'] or r['active'] == 0 and r['quantity'] > 0))",
+      "accepted": true,
+      "attempts": 1,
+      "validation_cases": 10
+    }
+  },
+  "changed": {
+    "invoice": {
+      "seconds": 10.424949433701657,
+      "input_tokens": 771,
+      "output_tokens": 84,
+      "pkg_j": 125.93897153713648,
+      "pkg_net_j": 61.218118173965294,
+      "pp0_j": 90.47909507025834,
+      "pp1_j": 0.830377329533601,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum((r['amount'] for r in rows if r['paid'] == 1 and r['refund'] == 0 and r['amount'] >= 50))",
+      "accepted": true,
+      "attempts": 2,
+      "validation_cases": 9
+    },
+    "eligibility": {
+      "seconds": 6.108366317312662,
+      "input_tokens": 381,
+      "output_tokens": 40,
+      "pkg_j": 64.19351550585077,
+      "pkg_net_j": 26.271155956241792,
+      "pp0_j": 47.3995062007546,
+      "pp1_j": 0.4108762959535441,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum(1 for r in rows if r['age'] >= 21 and r['score'] >= 75 and r['verified'] == 1)",
+      "accepted": true,
+      "attempts": 1,
+      "validation_cases": 10
+    },
+    "validation": {
+      "seconds": 8.572030470833333,
+      "input_tokens": 375,
+      "output_tokens": 69,
+      "pkg_j": 109.565310125809,
+      "pkg_net_j": 56.34786953718385,
+      "pp0_j": 76.39036382366942,
+      "pp1_j": 2.026911954516817,
+      "dram_j": null,
+      "nvml_gpu_j": null,
+      "expression": "sum(1 for r in rows if (r['quantity'] < 0 or r['quantity'] > r['capacity'] or (r['active'] == 0 and r['quantity'] > 0) or (r['active'] == 1 and r['quantity'] == 0)))",
+      "accepted": true,
+      "attempts": 1,
+      "validation_cases": 10
+    }
+  }
+}

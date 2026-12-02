@@ -1,0 +1,993 @@
+[
+  {
+    "case_id": "invoice-001",
+    "family": "invoice",
+    "version": "base",
+    "index": 1,
+    "rows": [
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 51,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 50,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 1
+      }
+    ],
+    "expected": 151
+  },
+  {
+    "case_id": "invoice-002",
+    "family": "invoice",
+    "version": "base",
+    "index": 2,
+    "rows": [
+      {
+        "amount": 12,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 51,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 87,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 12,
+        "paid": 1,
+        "refund": 1
+      }
+    ],
+    "expected": 101
+  },
+  {
+    "case_id": "invoice-003",
+    "family": "invoice",
+    "version": "base",
+    "index": 3,
+    "rows": [
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 100,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 87,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 50,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 12,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 50,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 0,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 0,
+        "paid": 0,
+        "refund": 0
+      }
+    ],
+    "expected": 100
+  },
+  {
+    "case_id": "invoice-004",
+    "family": "invoice",
+    "version": "base",
+    "index": 4,
+    "rows": [
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 100,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 1,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 51,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 87,
+        "paid": 0,
+        "refund": 0
+      },
+      {
+        "amount": 87,
+        "paid": 1,
+        "refund": 0
+      }
+    ],
+    "expected": 136
+  },
+  {
+    "case_id": "invoice-005",
+    "family": "invoice",
+    "version": "base",
+    "index": 5,
+    "rows": [
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 0,
+        "paid": 1,
+        "refund": 1
+      }
+    ],
+    "expected": 198
+  },
+  {
+    "case_id": "invoice-006",
+    "family": "invoice",
+    "version": "base",
+    "index": 6,
+    "rows": [
+      {
+        "amount": 87,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 87,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 12,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 100,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 1,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 12,
+        "paid": 0,
+        "refund": 1
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "case_id": "invoice-007",
+    "family": "invoice",
+    "version": "changed",
+    "index": 7,
+    "rows": [
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 12,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 12,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 51,
+        "paid": 0,
+        "refund": 1
+      },
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 1
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "case_id": "invoice-008",
+    "family": "invoice",
+    "version": "changed",
+    "index": 8,
+    "rows": [
+      {
+        "amount": 49,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 87,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 100,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 1
+      },
+      {
+        "amount": 12,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 1,
+        "paid": 1,
+        "refund": 0
+      },
+      {
+        "amount": 49,
+        "paid": 0,
+        "refund": 1
+      }
+    ],
+    "expected": 100
+  },
+  {
+    "case_id": "eligibility-001",
+    "family": "eligibility",
+    "version": "base",
+    "index": 1,
+    "rows": [
+      {
+        "age": 18,
+        "score": 76,
+        "verified": 1
+      },
+      {
+        "age": 17,
+        "score": 75,
+        "verified": 1
+      },
+      {
+        "age": 20,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 95,
+        "verified": 0
+      },
+      {
+        "age": 17,
+        "score": 95,
+        "verified": 0
+      },
+      {
+        "age": 20,
+        "score": 76,
+        "verified": 0
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "case_id": "eligibility-002",
+    "family": "eligibility",
+    "version": "base",
+    "index": 2,
+    "rows": [
+      {
+        "age": 19,
+        "score": 60,
+        "verified": 0
+      },
+      {
+        "age": 17,
+        "score": 61,
+        "verified": 0
+      },
+      {
+        "age": 18,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 59,
+        "verified": 0
+      }
+    ],
+    "expected": 0
+  },
+  {
+    "case_id": "eligibility-003",
+    "family": "eligibility",
+    "version": "base",
+    "index": 3,
+    "rows": [
+      {
+        "age": 18,
+        "score": 61,
+        "verified": 0
+      },
+      {
+        "age": 18,
+        "score": 74,
+        "verified": 1
+      },
+      {
+        "age": 22,
+        "score": 61,
+        "verified": 1
+      },
+      {
+        "age": 20,
+        "score": 75,
+        "verified": 0
+      },
+      {
+        "age": 18,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 76,
+        "verified": 1
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "case_id": "eligibility-004",
+    "family": "eligibility",
+    "version": "base",
+    "index": 4,
+    "rows": [
+      {
+        "age": 22,
+        "score": 74,
+        "verified": 0
+      },
+      {
+        "age": 22,
+        "score": 59,
+        "verified": 0
+      },
+      {
+        "age": 22,
+        "score": 75,
+        "verified": 1
+      },
+      {
+        "age": 22,
+        "score": 95,
+        "verified": 1
+      }
+    ],
+    "expected": 2
+  },
+  {
+    "case_id": "eligibility-005",
+    "family": "eligibility",
+    "version": "base",
+    "index": 5,
+    "rows": [
+      {
+        "age": 21,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 19,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 19,
+        "score": 76,
+        "verified": 0
+      },
+      {
+        "age": 22,
+        "score": 60,
+        "verified": 1
+      },
+      {
+        "age": 21,
+        "score": 76,
+        "verified": 1
+      },
+      {
+        "age": 35,
+        "score": 74,
+        "verified": 0
+      },
+      {
+        "age": 19,
+        "score": 74,
+        "verified": 1
+      },
+      {
+        "age": 21,
+        "score": 76,
+        "verified": 0
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "case_id": "eligibility-006",
+    "family": "eligibility",
+    "version": "base",
+    "index": 6,
+    "rows": [
+      {
+        "age": 19,
+        "score": 59,
+        "verified": 0
+      },
+      {
+        "age": 19,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 22,
+        "score": 95,
+        "verified": 0
+      },
+      {
+        "age": 17,
+        "score": 75,
+        "verified": 0
+      },
+      {
+        "age": 19,
+        "score": 61,
+        "verified": 1
+      },
+      {
+        "age": 20,
+        "score": 76,
+        "verified": 0
+      },
+      {
+        "age": 35,
+        "score": 76,
+        "verified": 1
+      },
+      {
+        "age": 35,
+        "score": 60,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 74,
+        "verified": 0
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "case_id": "eligibility-007",
+    "family": "eligibility",
+    "version": "changed",
+    "index": 7,
+    "rows": [
+      {
+        "age": 20,
+        "score": 60,
+        "verified": 0
+      },
+      {
+        "age": 35,
+        "score": 61,
+        "verified": 1
+      },
+      {
+        "age": 21,
+        "score": 75,
+        "verified": 1
+      },
+      {
+        "age": 17,
+        "score": 60,
+        "verified": 1
+      },
+      {
+        "age": 17,
+        "score": 75,
+        "verified": 0
+      },
+      {
+        "age": 19,
+        "score": 76,
+        "verified": 1
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "case_id": "eligibility-008",
+    "family": "eligibility",
+    "version": "changed",
+    "index": 8,
+    "rows": [
+      {
+        "age": 21,
+        "score": 76,
+        "verified": 1
+      },
+      {
+        "age": 18,
+        "score": 61,
+        "verified": 0
+      },
+      {
+        "age": 17,
+        "score": 59,
+        "verified": 1
+      },
+      {
+        "age": 19,
+        "score": 76,
+        "verified": 1
+      }
+    ],
+    "expected": 1
+  },
+  {
+    "case_id": "validation-001",
+    "family": "validation",
+    "version": "base",
+    "index": 1,
+    "rows": [
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 1
+      },
+      {
+        "quantity": 11,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": 6,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 1,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": 6,
+        "capacity": 5,
+        "active": 0
+      }
+    ],
+    "expected": 8
+  },
+  {
+    "case_id": "validation-002",
+    "family": "validation",
+    "version": "base",
+    "index": 2,
+    "rows": [
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 0,
+        "capacity": 0,
+        "active": 1
+      },
+      {
+        "quantity": 2,
+        "capacity": 1,
+        "active": 0
+      },
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 0
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "case_id": "validation-003",
+    "family": "validation",
+    "version": "base",
+    "index": 3,
+    "rows": [
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 0,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 1,
+        "active": 0
+      },
+      {
+        "quantity": 11,
+        "capacity": 10,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 0,
+        "active": 1
+      }
+    ],
+    "expected": 6
+  },
+  {
+    "case_id": "validation-004",
+    "family": "validation",
+    "version": "base",
+    "index": 4,
+    "rows": [
+      {
+        "quantity": -1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 0,
+        "capacity": 1,
+        "active": 0
+      },
+      {
+        "quantity": 1,
+        "capacity": 5,
+        "active": 0
+      },
+      {
+        "quantity": 5,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 0
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "case_id": "validation-005",
+    "family": "validation",
+    "version": "base",
+    "index": 5,
+    "rows": [
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": -1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 11,
+        "capacity": 10,
+        "active": 0
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "case_id": "validation-006",
+    "family": "validation",
+    "version": "base",
+    "index": 6,
+    "rows": [
+      {
+        "quantity": 0,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": 1,
+        "capacity": 10,
+        "active": 1
+      },
+      {
+        "quantity": 1,
+        "capacity": 1,
+        "active": 1
+      },
+      {
+        "quantity": 1,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": 5,
+        "capacity": 5,
+        "active": 0
+      },
+      {
+        "quantity": 5,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": 10,
+        "capacity": 10,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 0,
+        "active": 1
+      },
+      {
+        "quantity": -1,
+        "capacity": 5,
+        "active": 1
+      }
+    ],
+    "expected": 4
+  },
+  {
+    "case_id": "validation-007",
+    "family": "validation",
+    "version": "changed",
+    "index": 7,
+    "rows": [
+      {
+        "quantity": 1,
+        "capacity": 0,
+        "active": 0
+      },
+      {
+        "quantity": 0,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": -1,
+        "capacity": 10,
+        "active": 1
+      },
+      {
+        "quantity": 0,
+        "capacity": 5,
+        "active": 1
+      }
+    ],
+    "expected": 3
+  },
+  {
+    "case_id": "validation-008",
+    "family": "validation",
+    "version": "changed",
+    "index": 8,
+    "rows": [
+      {
+        "quantity": 0,
+        "capacity": 5,
+        "active": 1
+      },
+      {
+        "quantity": 11,
+        "capacity": 10,
+        "active": 0
+      },
+      {
+        "quantity": -1,
+        "capacity": 1,
+        "active": 0
+      },
+      {
+        "quantity": 2,
+        "capacity": 1,
+        "active": 0
+      }
+    ],
+    "expected": 4
+  }
+]

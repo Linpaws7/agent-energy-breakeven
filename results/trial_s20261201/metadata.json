@@ -1,0 +1,149 @@
+{
+  "timestamp_utc": "2026-12-01T16:11:02.414761+00:00",
+  "model": "qwen3:1.7b",
+  "seed": 20261201,
+  "stable_per_family": 6,
+  "changed_per_family": 2,
+  "generation_attempt_limit": 2,
+  "correctness_threshold": 0.9,
+  "hybrid_fallback": "agent",
+  "agent_max_steps": 4,
+  "platform": "Windows",
+  "os_release": "10",
+  "architecture": "AMD64",
+  "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "python": "3.11.7",
+  "ollama_version": {
+    "version": "0.40.17"
+  },
+  "meter": {
+    "scope": "Windows EMI/PDH Intel RAPL package counters (PKG=CPU+iGPU+uncore, PP0=cores, PP1=iGPU). Excludes DRAM (if unsupported), display, storage, motherboard VRMs, and wall-plug losses; not whole-system AC energy.",
+    "gpu_index": null,
+    "rapl_enabled": true,
+    "nvml_enabled": false,
+    "supported_counters": [
+      "pkg_j",
+      "pp0_j",
+      "pp1_j"
+    ],
+    "unsupported_counters": [
+      "dram_j",
+      "nvml_gpu_j"
+    ],
+    "excludes": [
+      "dram_j",
+      "nvml_gpu_j",
+      "display",
+      "storage",
+      "motherboard_vrms",
+      "ac_dc_psu_losses"
+    ],
+    "rapl_backend": "Windows PDH Energy Meter (Intel RAPL)",
+    "rapl_supported": {
+      "pkg_j": true,
+      "pp0_j": true,
+      "pp1_j": true,
+      "dram_j": false
+    }
+  },
+  "system_snapshot_before": {
+    "cpu_count_physical": 10,
+    "cpu_count_logical": 12,
+    "ram_total_gb": 15.83,
+    "ram_available_gb": 2.9,
+    "cpu_percent_1s": 19.6,
+    "power_plugged": false,
+    "battery_percent": 100
+  },
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M"
+  },
+  "matching_model_tags": [
+    {
+      "name": "qwen3:1.7b",
+      "model": "qwen3:1.7b",
+      "modified_at": "2026-11-30T18:25:32.9203802+05:30",
+      "size": 1359293444,
+      "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "2.0B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 40960,
+        "embedding_length": 2048,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools",
+        "thinking"
+      ]
+    }
+  ],
+  "settings": {
+    "temperature": 0,
+    "think": false,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "keep_alive": "30m"
+  },
+  "status": "complete",
+  "idle_baseline": {
+    "before": {
+      "seconds": 4.0023683,
+      "energy": {
+        "pkg_j": 29.870906997617567,
+        "pp0_j": 18.012018999594147,
+        "pp1_j": 0.3667319999999563,
+        "dram_j": null,
+        "nvml_gpu_j": null,
+        "pkg_net_j": null
+      },
+      "power_w": {
+        "pkg_w": 7.463307911372766,
+        "pp0_w": 4.500340210968128,
+        "pp1_w": 0.0916287489084791,
+        "nvml_gpu_w": null
+      }
+    },
+    "after": {
+      "seconds": 4.0005972,
+      "energy": {
+        "pkg_j": 19.8158500007994,
+        "pp0_j": 7.371971999993548,
+        "pp1_j": 1.1927939975998925,
+        "dram_j": null,
+        "nvml_gpu_j": null,
+        "pkg_net_j": -10.041838732176334
+      },
+      "power_w": {
+        "pkg_w": 4.953222984008338,
+        "pp0_w": 1.842717882218572,
+        "pp1_w": 0.29815398501001117,
+        "nvml_gpu_w": null
+      }
+    },
+    "mean_pkg_w": 6.208265447690552
+  },
+  "system_snapshot_after": {
+    "cpu_count_physical": 10,
+    "cpu_count_logical": 12,
+    "ram_total_gb": 15.83,
+    "ram_available_gb": 4.09,
+    "cpu_percent_1s": 33.0,
+    "power_plugged": false,
+    "battery_percent": 97
+  }
+}
